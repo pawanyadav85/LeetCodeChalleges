@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0645-set-mismatch) |
 ## Recursion
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0509-fibonacci-number) |
