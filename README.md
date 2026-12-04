@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0724-find-pivot-index) |
+| [0861-score-after-flipping-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0861-score-after-flipping-matrix) |
 | [0875-koko-eating-bananas](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0992-subarrays-with-k-different-integers) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0073-set-matrix-zeroes) |
+| [0861-score-after-flipping-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0861-score-after-flipping-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0645-set-mismatch) |
+| [0861-score-after-flipping-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0861-score-after-flipping-matrix) |
 ## Recursion
 |  |
 | ------- |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0011-container-with-most-water) |
+| [0861-score-after-flipping-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0861-score-after-flipping-matrix) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1903-largest-odd-number-in-string](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
