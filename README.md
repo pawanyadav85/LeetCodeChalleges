@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0342-power-of-four) |
@@ -532,4 +534,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0215-kth-largest-element-in-an-array) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
