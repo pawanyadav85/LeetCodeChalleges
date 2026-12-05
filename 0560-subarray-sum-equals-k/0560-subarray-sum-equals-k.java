@@ -1,18 +1,16 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        for(int i = 1 ; i < nums.length; i++){
-            nums[i] = nums[i - 1] + nums[i];
-        }
-        Map<Integer,Integer> map = new HashMap<>();
-        map.put(0,1);
+        int n = nums.length;
         int count = 0;
-        for(int i = 0; i<nums.length;i++){
-            int req = nums[i] - k;
-            if(map.containsKey(req)){
-                count += map.get(req);
+        for(int i = 0; i < n ; i++){
+            int sum = 0;
+            for(int j = i ; j < n ;j++){
+                sum += nums[j];
+                if(sum == k){
+                    count++;
+                }
             }
-            map.put(nums[i],map.getOrDefault(nums[i],0) + 1);
         }
-        return count;
+        return count;    // time complexity O(n^2)
     }
 }
