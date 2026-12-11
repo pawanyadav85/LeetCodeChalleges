@@ -436,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0938-range-sum-of-bst) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0938-range-sum-of-bst) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -482,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0226-invert-binary-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Pigeonhole Principle
 |  |
 | ------- |
