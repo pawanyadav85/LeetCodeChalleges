@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0509-fibonacci-number) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Quicksort
