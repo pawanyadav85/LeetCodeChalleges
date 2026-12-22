@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0217-contains-duplicate) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0295-find-median-from-data-stream) |
