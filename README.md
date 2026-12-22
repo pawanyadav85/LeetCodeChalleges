@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1046-last-stone-weight) |
+| [1051-height-checker](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1051-height-checker) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1480-running-sum-of-1d-array) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0645-set-mismatch](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0645-set-mismatch) |
 | [0973-k-closest-points-to-origin](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0973-k-closest-points-to-origin) |
+| [1051-height-checker](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Dynamic Programming
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1051-height-checker) |
 ## DP on Trees
 |  |
 | ------- |
@@ -607,4 +610,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0051-n-queens) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
