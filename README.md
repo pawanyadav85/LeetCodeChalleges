@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0682-baseball-game) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0073-set-matrix-zeroes) |
+| [0542-01-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0542-01-matrix) |
 | [0861-score-after-flipping-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0861-score-after-flipping-matrix) |
 ## Hash Table
 |  |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0542-01-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Quicksort
@@ -524,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0226-invert-binary-tree) |
+| [0542-01-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0958-check-completeness-of-a-binary-tree) |
