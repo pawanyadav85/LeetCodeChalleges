@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0542-01-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Quicksort
 |  |
 | ------- |
