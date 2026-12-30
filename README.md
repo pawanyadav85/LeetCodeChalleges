@@ -324,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
 ## Greedy
 |  |
 | ------- |
@@ -420,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -537,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0226-invert-binary-tree) |
 | [0542-01-matrix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Pigeonhole Principle
@@ -654,5 +657,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0841-keys-and-rooms) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
