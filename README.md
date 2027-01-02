@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0018-4sum) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0125-valid-palindrome) |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0118-pascals-triangle) |
@@ -671,4 +674,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0785-is-graph-bipartite) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/pawanyadav85/LeetCodeChalleges/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
